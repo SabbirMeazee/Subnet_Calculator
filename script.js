@@ -54,4 +54,6 @@ function calculateSubnet() {
         <p><strong>Subnet Visualization</strong></p>
         <p>${networkAddress} ─────────── ${broadcastAddress}</p>
     `;
+    // document.getElementById("ip").value = '';
+    // document.getElementById("cidr").value = '';
 }
